@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sateesh Satyarthi | VLSI & FPGA</title>
+<style>
+*{box-sizing:border-box}
+body{--bg:#090f17;--ink:#f1f5fa;--sub:#a6b5c8;--line:#263546;--mint:#69f2c5;--panel:#101b28;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,sans-serif;margin:auto;width:min(1120px,90%)}
+body.light{--bg:#f6faf9;--ink:#102334;--sub:#465b69;--line:#bbd0d0;--mint:#006952;--panel:white}
+a{color:inherit;text-decoration:none}a:hover,em,small,output{color:var(--mint)}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header,footer{padding:22px 0;font-size:14px}nav{gap:30px}
+b,small,output,label{font: bold 13px monospace;letter-spacing:1px}
+b{font-size:20px}button,input,.btn{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 15px}
+button,.btn{cursor:pointer}button:hover,.btn:hover,article:hover{border-color:var(--mint)}
+.btn{display:inline-block;margin:8px 10px 0 0;padding:13px 20px;font-weight:bold}
+.primary{background:var(--mint);color:var(--bg)}.primary:hover{opacity:.85;color:var(--bg)}
+section,footer{border-top:1px solid var(--line)}section{padding:70px 0}
+#home{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:3%;padding:85px 0}
+h1,h2,h3{line-height:1.04;letter-spacing:-.055em;margin:20px 0}
+h1{font-size:clamp(54px,7.4vw,103px)}em{font-family:Georgia,serif;font-weight:400}
+h2{font-size:clamp(35px,5vw,58px)}h3{font-size:26px;letter-spacing:-.03em}
+p,footer{color:var(--sub)}p{max-width:620px;font-size:18px}
+svg{width:100%;background:radial-gradient(ellipse,#17565450,transparent 68%)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+article,#lab form{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px}
+article{min-width:0;overflow-wrap:anywhere}article p{font-size:16px}article a{display:block}article span{float:right;color:var(--mint)}
+input{display:block;width:105px;font:24px monospace;margin-top:10px;background:var(--bg)}output{font-size:22px}
+@media(max-width:740px){#home,.grid{grid-template-columns:1fr}#home,section{padding:44px 0}nav{order:3;width:100%;gap:10px}svg{max-width:420px;margin:auto}small{font-size:11px}#home{gap:16px}h1{font-size:15vw}}
+</style>
+<body>
+<header><a href="#home"><b>SS<em>.</em></b> &nbsp; / &nbsp; Portfolio</a>
+<nav><a href="#work">Work</a><a href="#lab">Lab</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button id="theme">☀ Light</button></header>
+<main>
+<!-- Edit your introduction here -->
+<section id="home"><div>
+<small>● &nbsp; ECE STUDENT &nbsp; / &nbsp; LUCKNOW, INDIA</small>
+<h1>Sateesh<br><em>Satyarthi.</em></h1>
+<strong>VLSI Design &nbsp; / &nbsp; FPGA &nbsp; / &nbsp; TCAD</strong>
+<p>I design digital circuits in Verilog and simulate transistors in Sentaurus. My work ranges from a four-bit adder to a signed hardware multiplier.</p>
+<a class="btn primary" href="#work">View projects ↓</a><a class="btn" href="https://github.com/itzzsamy000">GitHub ↗</a>
+</div>
+<svg viewBox="-250 -220 500 450" role="img" aria-label="Isometric illustration of a processor and its circuit traces">
+<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle r="1" cx="1" cy="1" fill="var(--sub)" opacity=".3"/></pattern>
+<linearGradient id="die" x2="1" y2="1"><stop stop-color="#345967"/><stop offset=".6" stop-color="#112a3c"/><stop offset="1" stop-color="#176655"/></linearGradient>
+<g id="pins" stroke="#4bbda4" fill="none"></g></defs>
+<rect x="-245" y="-215" width="490" height="420" fill="url(#dots)"/>
+<g transform="translate(0 26) scale(1 .63) rotate(45)">
+<use href="#pins"/><use href="#pins" transform="rotate(90)"/><use href="#pins" transform="rotate(180)"/><use href="#pins" transform="rotate(270)"/>
+</g>
+<g transform="scale(1 .63) rotate(45)" id="layers"></g>
+<g transform="translate(0 -24) scale(1 .63) rotate(45)" text-anchor="middle" fill="#98ffe1" font-family="monospace">
+<rect x="-94" y="-94" width="188" height="188" rx="8" stroke="#7efbd8" fill="url(#die)"/>
+<circle cx="-76" cy="-76" r="4"/><text y="12" font-size="63" font-weight="bold">SS</text><text y="46" letter-spacing="4">RTL • FPGA</text></g>
+<text x="-230" y="205" font-family="monospace" font-size="11" fill="var(--sub)">FIG. 01 / DIGITAL DESIGN</text></svg></section>
+<section id="work"><small>01 / WORK</small><div class="row"><h2>Selected projects</h2><a href="https://github.com/itzzsamy000?tab=repositories">All repositories ↗</a></div>
+<div class="grid" id="projects"></div></section>
+<section id="lab"><small>02 / INTERACTIVE LAB</small><h2>Try the 4-bit adder</h2>
+<p>Enter two unsigned numbers from 0 to 15. The fifth bit carries out when the sum exceeds 15.</p>
+<form class="row" onsubmit="return false"><label>A<input id="a" type="number" min="0" max="15" required value="11"></label>+<label>B<input id="b" type="number" min="0" max="15" required value="7"></label><output id="sum" for="a b"></output></form></section>
+<section id="about"><small>03 / ABOUT</small><h2>From devices to circuits</h2>
+<p>I'm an Electronics and Communication Engineering student in Lucknow. I use Sentaurus TCAD to explore how transistor geometry affects device behavior. On the digital side, I use Verilog and Vivado to study how arithmetic circuits map onto FPGAs.</p></section>
+<section id="contact"><small>04 / CONTACT</small><h2>Let's talk <em>hardware.</em></h2>
+<p>For internships, research collaborations or questions about my projects, message me on LinkedIn.</p>
+<a class="btn primary" href="https://www.linkedin.com/in/sateesh-satyarthi">LinkedIn ↗</a><a class="btn" href="https://github.com/itzzsamy000">GitHub ↗</a></section>
+</main><footer>Sateesh Satyarthi <a href="#home">Back to top ↑</a></footer>
+<script>
+// Edit featured projects here: repository, title, tools, summary
+const featured=[
+['Radix4-Booth-Multiplier-Verilog','Radix-4 Booth multiplier','VERILOG / FPGA','An 8 × 8 signed multiplier that uses Booth recoding and a carry-save adder to reduce partial products.'],
+['Sentaurus-TCAD-VTFET-Simulation','Vertical tunnel FET','SENTAURUS / TCAD','A vertical transistor simulation for studying band-to-band tunneling in a low-power device.'],
+['4-bit_parallel_adder_verilog','4-bit parallel adder','VERILOG / RTL','A digital circuit that adds two four-bit inputs and produces a sum and carry. Try the interactive model below.'],
+['Sentaurus-TCAD-NMOS-Simulation','NMOS simulation','SENTAURUS / TCAD','A device-level model for exploring how gate voltage controls current in an n-channel MOSFET.']
+]
+const $=id=>document.getElementById(id)
+function card(repo,title,tools,desc){
+const el=document.createElement('article')
+el.innerHTML='<a><span>↗</span><small></small><h3></h3><p></p></a>'
+el.firstChild.href='https://github.com/itzzsamy000/'+encodeURIComponent(repo)
+;[tools,title,desc].forEach((v,i)=>el.firstChild.children[i+1].textContent=v)
+$('projects').append(el)
+}
+// Automatically add other original public repositories. Edit exclusions below.
+const skip=['itzzsamy000','port','portfollio_sateesh','any-data-paste','itzzsamy000.github.io','portfolio',...featured.map(x=>x[0].toLowerCase())]
+featured.forEach(x=>card(...x))
+fetch('https://api.github.com/users/itzzsamy000/repos?sort=pushed&per_page=100').then(r=>r.ok?r.json():[]).then(list=>{
+for(const x of list)if(!x.fork&&!x.archived&&!skip.includes(x.name.toLowerCase()))card(x.name,x.name.replace(/[-_]/g,' '),x.language||'GITHUB',x.description||'Explore this repository on GitHub.')
+}).catch(()=>{})
+function add(){
+const a=$('a'),b=$('b'),n=+a.value + +b.value
+$('sum').textContent=a.validity.valid&&b.validity.valid?'Carry '+(n>>4)+' · Sum '+(n%16).toString(2).padStart(4,'0')+' = '+n+' total':'Use integers 0–15'
+}
+document.querySelector('form').oninput=add
+add()
+$('theme').onclick=()=>{$('theme').textContent=document.body.classList.toggle('light')?'☾ Dark':'☀ Light'}
+for(let i=-6;i<=6;i++){
+let x=i*17,y=-178-(i*i*7%53),z=x+i*11
+$('pins').innerHTML+='<path d="M'+x+' -120V'+y+'L'+z+' '+(y-Math.abs(i*11))+'v-32"/><circle cx="'+z+'" cy="'+(y-Math.abs(i*11)-32)+'" r="3"/><path stroke="#98cbcb" stroke-width="8" d="M'+x+' -120v-33"/>'
+}
+for(let i=24;i>=-24;i-=4)$('layers').innerHTML+='<rect transform="translate('+i+' '+i+')" x="-126" y="-126" width="252" height="252" rx="12" fill="'+(i===-24?'url(#die)':'#101e30')+'" stroke="'+(i%12?'#284154':'#71eac6')+'"/>'
+</script></body></html>
